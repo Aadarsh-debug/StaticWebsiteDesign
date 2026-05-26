@@ -1,7 +1,5 @@
 import { useState } from "react";
-
-const heroImage =
-  "https://images.unsplash.com/photo-1652858672796-960164bd632b?auto=format&fit=crop&fm=jpg&q=80&w=1400";
+import heroImage from "./assets/ngo-children.jpg";
 
 const impactStats = [
   { value: "1860", label: "Indian Society Act" },
