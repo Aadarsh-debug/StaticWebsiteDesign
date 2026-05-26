@@ -1,0 +1,6 @@
+services:
+  - type: static
+    name: shecanfoundation
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    autoDeployTrigger: commit
